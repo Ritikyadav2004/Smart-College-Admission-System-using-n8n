@@ -95,18 +95,7 @@ Automatically notifies admin when a new application is submitted.
 
 Run n8n locally using Docker:
 
-# Project Structure
-Form Trigger
-   ↓
-Edit Fields
-   ↓
-IF Eligibility Check
-   ↓
-IF Scholarship Check
-   ↓
-Google Sheets
-   ├── Student Email
-   └── Admin Email
+
 
 ```bash
 docker run -it --rm --name n8n -p 5678:5678 -v n8n_data:/home/node/.n8n n8nio/n8n
